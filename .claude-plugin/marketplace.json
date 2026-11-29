@@ -1,0 +1,12 @@
+{
+  "name": "typewriter-caption",
+  "owner": { "name": "Nicky Anastasov" },
+  "plugins": [
+    {
+      "name": "typewriter-caption",
+      "description": "Typewriter-style captions with synthesized key-click sound for vertical video.",
+      "source": "./",
+      "category": "media"
+    }
+  ]
+}

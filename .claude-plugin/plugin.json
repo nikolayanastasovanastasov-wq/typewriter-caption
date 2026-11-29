@@ -1,0 +1,9 @@
+{
+  "name": "typewriter-caption",
+  "description": "Typewriter-style captions with synthesized key-click sound, burned into vertical video for TikTok, Reels and Shorts.",
+  "version": "1.0.0",
+  "author": { "name": "Nicky Anastasov" },
+  "license": "MIT",
+  "keywords": ["video", "ffmpeg", "tiktok", "reels", "captions", "typewriter", "claude-skills"],
+  "skills": "./skills/"
+}
