@@ -12,8 +12,12 @@ VARANASI, INDIA
 ON THE GANGES · 25.3° N▌
 ```
 
-<!-- demo: replace with a GIF or MP4 of a real clip -->
-<!-- ![demo](assets/demo.gif) -->
+<p align="center">
+  <img src="assets/demo.gif" width="300" alt="Typewriter caption VARANASI, INDIA typed over a boat ride on the Ganges at sunset">
+</p>
+<p align="center">
+  <a href="assets/demo.mp4">▶ Watch with sound</a> · Varanasi, India · <code>--style film --layout fit --font-size 64</code>
+</p>
 
 - Works with **Latin, Cyrillic and Greek**
 - **No samples, no assets**: the sound is generated in code
